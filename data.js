@@ -467,5 +467,15 @@ const ROUNDS = [
     start: 4.32, end: 49.68,
     lat: 33.9316, lng: -117.9455,
     answer: "La Habra, California, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-11-29. ViralHog upload:
+    // https://www.youtube.com/watch?v=6Y8rUoqU4_s. Place from the description: "Occurred on
+    // February 13, 2018 / Lysterfield, Victoria, Australia". The uploader's licensing line names
+    // the city; the pin is the city's center as the geocoder puts it.
+    youtubeId: "6Y8rUoqU4_s",
+    start: 2.41, end: 27.69,
+    lat: -37.9349, lng: 145.3018,
+    answer: "Lysterfield, Victoria, Australia (approx.)"
   }
 ];
