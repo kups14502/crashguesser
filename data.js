@@ -487,5 +487,15 @@ const ROUNDS = [
     start: 0.88, end: 10.12,
     lat: 3.0515, lng: 101.5823,
     answer: "Subang Jaya, Malaysia (approx.)"
+  },
+  {
+    // Added after review on 2026-11-29. ViralHog upload:
+    // https://www.youtube.com/watch?v=4dt_8jyU_Cc. Place from the description: "Occurred on
+    // February 23, 2018 / Eau Claire, Wisconsin, USA". The uploader's licensing line names the
+    // city; the pin is the city's center as the geocoder puts it.
+    youtubeId: "4dt_8jyU_Cc",
+    start: 1.28, end: 14.72,
+    lat: 44.8113, lng: -91.4985,
+    answer: "Eau Claire, Wisconsin, USA (approx.)"
   }
 ];
