@@ -477,5 +477,15 @@ const ROUNDS = [
     start: 2.41, end: 27.69,
     lat: -37.9349, lng: 145.3018,
     answer: "Lysterfield, Victoria, Australia (approx.)"
+  },
+  {
+    // Added after review on 2026-11-29. ViralHog upload:
+    // https://www.youtube.com/watch?v=xvHRBaFrSV4. Place from the description: "Occurred on July
+    // 30, 2024 / Subang Jaya, Malaysia". The uploader's licensing line names the city; the pin is
+    // the city's center as the geocoder puts it.
+    youtubeId: "xvHRBaFrSV4",
+    start: 0.88, end: 10.12,
+    lat: 3.0515, lng: 101.5823,
+    answer: "Subang Jaya, Malaysia (approx.)"
   }
 ];
