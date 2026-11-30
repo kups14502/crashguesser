@@ -497,5 +497,15 @@ const ROUNDS = [
     start: 1.28, end: 14.72,
     lat: 44.8113, lng: -91.4985,
     answer: "Eau Claire, Wisconsin, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-11-30. ViralHog upload:
+    // https://www.youtube.com/watch?v=yfvX9rTz6d8. Place from the description: "Occurred on
+    // January 1, 2020 / Phoenix, Arizona, USA". The uploader's licensing line names the city; the
+    // pin is the city's center as the geocoder puts it.
+    youtubeId: "yfvX9rTz6d8",
+    start: 2.56, end: 29.44,
+    lat: 33.4484, lng: -112.0741,
+    answer: "Phoenix, Arizona, USA (approx.)"
   }
 ];
