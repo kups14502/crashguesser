@@ -507,5 +507,14 @@ const ROUNDS = [
     start: 2.56, end: 29.44,
     lat: 33.4484, lng: -112.0741,
     answer: "Phoenix, Arizona, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-11-30. Vinay Goel upload:
+    // https://www.youtube.com/watch?v=PLb-XNCJvZA. Place from the title: "Houston Texas USA".
+    // Night highway dashcam clip with only a date/time stamp on screen; title/description plainly
+    // name Houston, Texas, with no chyrons, logos, or legible signs in any frame.
+    youtubeId: "PLb-XNCJvZA",
+    lat: 29.7604, lng: -95.3698,
+    answer: "Houston, Texas, USA (approx.)"
   }
 ];
