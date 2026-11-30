@@ -516,5 +516,16 @@ const ROUNDS = [
     youtubeId: "PLb-XNCJvZA",
     lat: 29.7604, lng: -95.3698,
     answer: "Houston, Texas, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-11-30. Newsflare upload:
+    // https://www.youtube.com/watch?v=gPVdxyv-3ak. Place from the title: "Orillia, Ontario,
+    // Canada". Newsflare licensing upload names Orillia, ON directly; frames show only a
+    // translucent 'newsflare' watermark over a plain intersection, no street names or station
+    // graphics.
+    youtubeId: "gPVdxyv-3ak",
+    end: 45,
+    lat: 44.6085, lng: -79.4197,
+    answer: "Orillia, Ontario, Canada (approx.)"
   }
 ];
