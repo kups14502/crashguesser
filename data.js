@@ -546,5 +546,14 @@ const ROUNDS = [
     youtubeId: "sT1dgB2-tLA",
     lat: 43.0023, lng: -73.8512,
     answer: "Milton, New York, USA (Route 67 & Middle Line Road, approx.)"
+  },
+  {
+    // Added after review on 2026-12-01. ViralHog upload:
+    // https://www.youtube.com/watch?v=t5zy-Pf-pkc. Place from the description: "Syracuse, New
+    // York, USA". ViralHog description names Syracuse, NY directly; frames show only a stopped
+    // truck, a traffic signal, and a parking lot with no legible signage.
+    youtubeId: "t5zy-Pf-pkc",
+    lat: 43.0481, lng: -76.1474,
+    answer: "Syracuse, New York, USA (approx.)"
   }
 ];
