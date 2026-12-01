@@ -536,5 +536,15 @@ const ROUNDS = [
     youtubeId: "7cxfmGsnTWg",
     lat: 49.0847, lng: -123.0765,
     answer: "Ladner, British Columbia, Canada (approx.)"
+  },
+  {
+    // Added after review on 2026-12-01. ViralHog upload:
+    // https://www.youtube.com/watch?v=sT1dgB2-tLA. Place from the description: "Route 67 near
+    // Milton, New York. The crossing street at that traffic light is Middle Line Road.". The truck
+    // driver's own account in the description pins the exact intersection (Route 67 & Middle Line
+    // Road) near Milton, NY; on-screen text is only a GARMIN brand mark and a date/time stamp.
+    youtubeId: "sT1dgB2-tLA",
+    lat: 43.0023, lng: -73.8512,
+    answer: "Milton, New York, USA (Route 67 & Middle Line Road, approx.)"
   }
 ];
