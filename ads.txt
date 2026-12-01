@@ -1,0 +1,4 @@
+# CrashGuessr ads.txt
+# No ad sellers are authorized yet. Once AdSense approves the site, this file
+# gets the line: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# Run .tools/set-adsense-id.sh ca-pub-XXXXXXXXXXXXXXXX to fill it in.

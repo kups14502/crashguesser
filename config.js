@@ -5,13 +5,16 @@
 // its required IDs are filled in. monetize.js reads this object and ignores any
 // value that does not validate (wrong ID format, non-https URL).
 //
-// Before turning ads on:
-//   1. Get an approved AdSense account and fill in adsenseClient ("ca-pub-" and
-//      digits) plus a slot ID per placement.
-//   2. Publish /ads.txt at the site root with the line AdSense gives you
-//      (google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0).
-//   3. Add a privacy policy page and a consent banner (AdSense requires a
-//      Google-certified CMP for EEA/UK visitors).
+// AdSense setup:
+//   1. Run .tools/set-adsense-id.sh ca-pub-XXXXXXXXXXXXXXXX. It fills in
+//      adsenseClient below, the google-adsense-account verification meta tag on
+//      every page, and /ads.txt. Ads stay off; the meta tag is what AdSense's
+//      site review checks.
+//   2. Consent: AdSense's Privacy & messaging (a Google-certified CMP) shows the
+//      EEA/UK/CH consent message and the US-states opt-out. It rides on the
+//      adsbygoogle.js tag below, so it only appears once ads are switched on.
+//   3. After approval: create the ad units, fill in slots, set both enabled
+//      flags to true. privacy.html already covers AdSense.
 //
 // Affiliate links render with rel="sponsored" and a disclosure line under them
 // (FTC rule). Sponsor links render with rel="sponsored" too.
