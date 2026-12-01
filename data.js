@@ -527,5 +527,14 @@ const ROUNDS = [
     end: 45,
     lat: 44.6085, lng: -79.4197,
     answer: "Orillia, Ontario, Canada (approx.)"
+  },
+  {
+    // Added after review on 2026-12-01. ViralHog upload:
+    // https://www.youtube.com/watch?v=7cxfmGsnTWg. Place from the description: "Ladner, British
+    // Columbia, Canada". ViralHog's standard licensing line names Ladner, BC exactly; all six
+    // frames show a quiet suburban intersection with no signage, logos, or text naming a place.
+    youtubeId: "7cxfmGsnTWg",
+    lat: 49.0847, lng: -123.0765,
+    answer: "Ladner, British Columbia, Canada (approx.)"
   }
 ];
