@@ -373,3 +373,9 @@ button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
   #resultNextBtn { min-height: 38px; padding: 0 14px; font-size: 0.85rem; }
   .ad-banner { min-height: 50px; }
 }
+
+/* ------------------------------------------------------- site page links */
+.info-chip { justify-content: center; width: 34px; padding: 0; color: var(--muted); text-decoration: none; font-weight: 800; }
+.info-chip:hover, .info-chip:focus-visible { color: var(--text); border-color: var(--line-2); }
+.site-links { display: flex; justify-content: center; gap: 16px; margin-top: 16px; font-size: 0.8rem; }
+.site-links a { color: var(--muted); }
