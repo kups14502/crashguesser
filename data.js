@@ -555,5 +555,14 @@ const ROUNDS = [
     youtubeId: "t5zy-Pf-pkc",
     lat: 43.0481, lng: -76.1474,
     answer: "Syracuse, New York, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-02. ViralHog upload:
+    // https://www.youtube.com/watch?v=r5iBLRDareE. Place from the description: "Philadelphia,
+    // Pennsylvania, USA". ViralHog description names Philadelphia, PA directly; frames show a
+    // generic multi-lane intersection with no legible storefront or street signage.
+    youtubeId: "r5iBLRDareE",
+    lat: 39.9526, lng: -75.1652,
+    answer: "Philadelphia, Pennsylvania, USA (approx.)"
   }
 ];
