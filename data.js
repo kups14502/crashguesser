@@ -574,5 +574,15 @@ const ROUNDS = [
     start: 2.86, end: 32.84,
     lat: -37.8142, lng: 144.9632,
     answer: "Melbourne, Victoria, Australia (approx.)"
+  },
+  {
+    // Added after review on 2026-12-02. ViralHog upload:
+    // https://www.youtube.com/watch?v=1yevIzlTjzU. Place from the description: "Occurred on
+    // September 21, 2024 / Santa Monica, California, USA". The uploader's licensing line names the
+    // city; the pin is the city's center as the geocoder puts it.
+    youtubeId: "1yevIzlTjzU",
+    start: 2.64, end: 30.36,
+    lat: 34.0195, lng: -118.4912,
+    answer: "Santa Monica, California, USA (approx.)"
   }
 ];
