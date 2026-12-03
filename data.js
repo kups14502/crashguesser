@@ -604,5 +604,15 @@ const ROUNDS = [
     start: 2.18, end: 25.02,
     lat: 35.2272, lng: -80.8431,
     answer: "Charlotte, North Carolina, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-03. ViralHog upload:
+    // https://www.youtube.com/watch?v=N4qGtP_JDxE. Place from the description: "Occurred on May
+    // 21, 2022 / Tucson, Arizona, USA". The uploader's licensing line names the city; the pin is
+    // the city's center as the geocoder puts it.
+    youtubeId: "N4qGtP_JDxE",
+    start: 2.72, end: 31.28,
+    lat: 32.2229, lng: -110.9748,
+    answer: "Tucson, Arizona, USA (approx.)"
   }
 ];
