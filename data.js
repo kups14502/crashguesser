@@ -594,5 +594,15 @@ const ROUNDS = [
     start: 8.02, end: 92.18,
     lat: 47.6038, lng: -122.3301,
     answer: "Seattle, Washington, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-03. ViralHog upload:
+    // https://www.youtube.com/watch?v=q21ca4_G4I8. Place from the description: "Occurred on May 3,
+    // 2021 / Charlotte, North Carolina, USA". The uploader's licensing line names the city; the
+    // pin is the city's center as the geocoder puts it.
+    youtubeId: "q21ca4_G4I8",
+    start: 2.18, end: 25.02,
+    lat: 35.2272, lng: -80.8431,
+    answer: "Charlotte, North Carolina, USA (approx.)"
   }
 ];
