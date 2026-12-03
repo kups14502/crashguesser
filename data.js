@@ -584,5 +584,15 @@ const ROUNDS = [
     start: 2.64, end: 30.36,
     lat: 34.0195, lng: -118.4912,
     answer: "Santa Monica, California, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-03. ViralHog upload:
+    // https://www.youtube.com/watch?v=-DazKOqoYeY. Place from the description: "Occurred on April
+    // 3, 2024 / Seattle, Washington, USA". The uploader's licensing line names the city; the pin
+    // is the city's center as the geocoder puts it.
+    youtubeId: "-DazKOqoYeY",
+    start: 8.02, end: 92.18,
+    lat: 47.6038, lng: -122.3301,
+    answer: "Seattle, Washington, USA (approx.)"
   }
 ];
