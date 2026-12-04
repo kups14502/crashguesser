@@ -614,5 +614,15 @@ const ROUNDS = [
     start: 2.72, end: 31.28,
     lat: 32.2229, lng: -110.9748,
     answer: "Tucson, Arizona, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-04. ViralHog upload:
+    // https://www.youtube.com/watch?v=sTslJQMeelY. Place from the description: "Occurred on
+    // December 6, 2017 / Corpus Christi, Texas, USA". The uploader's licensing line names the
+    // city; the pin is the city's center as the geocoder puts it.
+    youtubeId: "sTslJQMeelY",
+    start: 4.78, end: 55.02,
+    lat: 27.7635, lng: -97.4033,
+    answer: "Corpus Christi, Texas, USA (approx.)"
   }
 ];
