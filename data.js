@@ -624,5 +624,15 @@ const ROUNDS = [
     start: 4.78, end: 55.02,
     lat: 27.7635, lng: -97.4033,
     answer: "Corpus Christi, Texas, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-04. ViralHog upload:
+    // https://www.youtube.com/watch?v=GUBQ3vOmjGQ. Place from the description: "Occurred on
+    // September 28, 2023 / Montebello, California, USA". The uploader's licensing line names the
+    // city; the pin is the city's center as the geocoder puts it.
+    youtubeId: "GUBQ3vOmjGQ",
+    start: 2.63, end: 30.27,
+    lat: 34.0159, lng: -118.112,
+    answer: "Montebello, California, USA (approx.)"
   }
 ];
