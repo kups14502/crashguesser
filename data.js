@@ -634,5 +634,15 @@ const ROUNDS = [
     start: 2.63, end: 30.27,
     lat: 34.0159, lng: -118.112,
     answer: "Montebello, California, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-04. ViralHog upload:
+    // https://www.youtube.com/watch?v=MTJYD5eHEng. Place from the description: "Occurred on
+    // October 23, 2020 / Budapest, Hungary". The uploader's licensing line names the city; the pin
+    // is the city's center as the geocoder puts it.
+    youtubeId: "MTJYD5eHEng",
+    start: 8.69, end: 99.91,
+    lat: 47.4979, lng: 19.0402,
+    answer: "Budapest, Hungary (approx.)"
   }
 ];
