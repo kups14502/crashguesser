@@ -644,5 +644,15 @@ const ROUNDS = [
     start: 8.69, end: 99.91,
     lat: 47.4979, lng: 19.0402,
     answer: "Budapest, Hungary (approx.)"
+  },
+  {
+    // Added after review on 2026-12-05. ViralHog upload:
+    // https://www.youtube.com/watch?v=kpfSpyD6PY0. Place from the description: "Occurred on July
+    // 30, 2021 / Kanata, Ontario, Canada". The uploader's licensing line names the city; the pin
+    // is the city's center as the geocoder puts it.
+    youtubeId: "kpfSpyD6PY0",
+    start: 2.15, end: 24.75,
+    lat: 45.3128, lng: -75.8941,
+    answer: "Kanata, Ontario, Canada (approx.)"
   }
 ];
