@@ -664,5 +664,15 @@ const ROUNDS = [
     start: 1.3, end: 14.9,
     lat: 41.8647, lng: -88.1102,
     answer: "Wheaton, Illinois, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-05. ViralHog upload:
+    // https://www.youtube.com/watch?v=8Pg_odPdEHE. Place from the description: "Occurred on
+    // January 20, 2018 / Riverview, Queensland, Australia". The uploader's licensing line names
+    // the city; the pin is the city's center as the geocoder puts it.
+    youtubeId: "8Pg_odPdEHE",
+    start: 3.27, end: 37.63,
+    lat: -27.5955, lng: 152.8459,
+    answer: "Riverview, Queensland, Australia (approx.)"
   }
 ];
