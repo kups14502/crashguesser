@@ -654,5 +654,15 @@ const ROUNDS = [
     start: 2.15, end: 24.75,
     lat: 45.3128, lng: -75.8941,
     answer: "Kanata, Ontario, Canada (approx.)"
+  },
+  {
+    // Added after review on 2026-12-05. ViralHog upload:
+    // https://www.youtube.com/watch?v=0nOhAHugqSQ. Place from the description: "Occurred on
+    // September 28, 2025 / Wheaton, Illinois, USA". The uploader's licensing line names the city;
+    // the pin is the city's center as the geocoder puts it.
+    youtubeId: "0nOhAHugqSQ",
+    start: 1.3, end: 14.9,
+    lat: 41.8647, lng: -88.1102,
+    answer: "Wheaton, Illinois, USA (approx.)"
   }
 ];
