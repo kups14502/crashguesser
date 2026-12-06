@@ -674,5 +674,15 @@ const ROUNDS = [
     start: 3.27, end: 37.63,
     lat: -27.5955, lng: 152.8459,
     answer: "Riverview, Queensland, Australia (approx.)"
+  },
+  {
+    // Added after review on 2026-12-06. ViralHog upload:
+    // https://www.youtube.com/watch?v=3nvNWTDTwq4. Place from the description: "Occurred on
+    // October 17, 2021 / Indianapolis, Indiana, USA". The uploader's licensing line names the
+    // city; the pin is the city's center as the geocoder puts it.
+    youtubeId: "3nvNWTDTwq4",
+    start: 2.4, end: 27.6,
+    lat: 39.7683, lng: -86.1584,
+    answer: "Indianapolis, Indiana, USA (approx.)"
   }
 ];
