@@ -694,5 +694,15 @@ const ROUNDS = [
     start: 4.82, end: 55.48,
     lat: -33.8698, lng: 151.2083,
     answer: "Sydney, New South Wales, Australia (approx.)"
+  },
+  {
+    // Added after review on 2026-12-06. ViralHog upload:
+    // https://www.youtube.com/watch?v=dsJdP6nIVhQ. Place from the description: "Occurred on August
+    // 9, 2019 / Aventura, Florida, USA". The uploader's licensing line names the city; the pin is
+    // the city's center as the geocoder puts it.
+    youtubeId: "dsJdP6nIVhQ",
+    start: 2.21, end: 25.39,
+    lat: 25.9565, lng: -80.1392,
+    answer: "Aventura, Florida, USA (approx.)"
   }
 ];
