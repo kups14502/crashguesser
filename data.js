@@ -684,5 +684,15 @@ const ROUNDS = [
     start: 2.4, end: 27.6,
     lat: 39.7683, lng: -86.1584,
     answer: "Indianapolis, Indiana, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-06. ViralHog upload:
+    // https://www.youtube.com/watch?v=i0N8l-t1XnU. Place from the description: "Occurred on
+    // September 3, 2023 / Sydney, New South Wales, Australia". The uploader's licensing line names
+    // the city; the pin is the city's center as the geocoder puts it.
+    youtubeId: "i0N8l-t1XnU",
+    start: 4.82, end: 55.48,
+    lat: -33.8698, lng: 151.2083,
+    answer: "Sydney, New South Wales, Australia (approx.)"
   }
 ];
