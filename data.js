@@ -713,5 +713,15 @@ const ROUNDS = [
     youtubeId: "WKLGBiQ8CAk",
     lat: 27.582, lng: -82.4302,
     answer: "Parrish, Florida, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-07. WooGlobe upload:
+    // https://www.youtube.com/watch?v=z83OI67DMiY. Place from the description: "the city of
+    // Naberezhnye Chelny on Prospekt Mira near the stop of Kampi". WooGlobe dashcam clip with no
+    // on-screen location text, and the description names the city and street precisely.
+    youtubeId: "z83OI67DMiY",
+    end: 29,
+    lat: 55.722, lng: 52.402,
+    answer: "Naberezhnye Chelny, Tatarstan, Russia (Prospekt Mira, approx.)"
   }
 ];
