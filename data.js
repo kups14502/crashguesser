@@ -723,5 +723,14 @@ const ROUNDS = [
     end: 29,
     lat: 55.722, lng: 52.402,
     answer: "Naberezhnye Chelny, Tatarstan, Russia (Prospekt Mira, approx.)"
+  },
+  {
+    // Added after review on 2026-12-07. David La upload:
+    // https://www.youtube.com/watch?v=9A9ob5Mv3Yc. Place from the description: "Stockton,
+    // California Hammer Lane @ Don/Meadow". Clean windshield dashcam footage of the crash with no
+    // overlays beyond normal player UI, and the description gives an exact intersection.
+    youtubeId: "9A9ob5Mv3Yc",
+    lat: 37.9975, lng: -121.3055,
+    answer: "Stockton, California, USA (Hammer Lane & Don/Meadow, approx.)"
   }
 ];
