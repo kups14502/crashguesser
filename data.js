@@ -704,5 +704,14 @@ const ROUNDS = [
     start: 2.21, end: 25.39,
     lat: 25.9565, lng: -80.1392,
     answer: "Aventura, Florida, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-07. Newsflare upload:
+    // https://www.youtube.com/watch?v=WKLGBiQ8CAk. Place from the description: "Parrish, Florida".
+    // Standalone Newsflare dashcam upload, only a Garmin date/time/speed stamp on screen, no
+    // chyron, and the description names the town plainly.
+    youtubeId: "WKLGBiQ8CAk",
+    lat: 27.582, lng: -82.4302,
+    answer: "Parrish, Florida, USA (approx.)"
   }
 ];
