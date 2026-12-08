@@ -751,5 +751,14 @@ const ROUNDS = [
     youtubeId: "2wKjMMYwwrs",
     lat: 40.7323, lng: -73.4457,
     answer: "Farmingdale, New York, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-08. ViralHog upload:
+    // https://www.youtube.com/watch?v=CVjW-QUqAEk. Place from the description: "Denver, Colorado,
+    // USA". ViralHog clip naming the city with no overlays beyond a timestamp/brand watermark, one
+    // continuous scene on a bridge.
+    youtubeId: "CVjW-QUqAEk",
+    lat: 39.7392, lng: -104.9903,
+    answer: "Denver, Colorado, USA (approx.)"
   }
 ];
