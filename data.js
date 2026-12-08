@@ -742,5 +742,14 @@ const ROUNDS = [
     end: 68,
     lat: 54.5049, lng: 36.2708,
     answer: "Kaluga, Kaluga Oblast, Russia (65 Let Pobedy St, approx.)"
+  },
+  {
+    // Added after review on 2026-12-08. ViralHog upload:
+    // https://www.youtube.com/watch?v=2wKjMMYwwrs. Place from the description: "Farmingdale, New
+    // York, USA". ViralHog clip in the standard 'Occurred on / City, State, Country' format, clean
+    // dashcam POV, only a small timestamp on screen.
+    youtubeId: "2wKjMMYwwrs",
+    lat: 40.7323, lng: -73.4457,
+    answer: "Farmingdale, New York, USA (approx.)"
   }
 ];
