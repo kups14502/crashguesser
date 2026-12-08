@@ -732,5 +732,15 @@ const ROUNDS = [
     youtubeId: "9A9ob5Mv3Yc",
     lat: 37.9975, lng: -121.3055,
     answer: "Stockton, California, USA (Hammer Lane & Don/Meadow, approx.)"
+  },
+  {
+    // Added after review on 2026-12-08. WooGlobe upload:
+    // https://www.youtube.com/watch?v=h-Ln6srLRLk. Place from the description: "caught on camera
+    // in Kaluga, 65 Let Pobedy street, Kaluga, Russia". WooGlobe upload with no captions or
+    // chyron, and the description names the exact street and city.
+    youtubeId: "h-Ln6srLRLk",
+    end: 68,
+    lat: 54.5049, lng: 36.2708,
+    answer: "Kaluga, Kaluga Oblast, Russia (65 Let Pobedy St, approx.)"
   }
 ];
