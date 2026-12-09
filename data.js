@@ -760,5 +760,15 @@ const ROUNDS = [
     youtubeId: "CVjW-QUqAEk",
     lat: 39.7392, lng: -104.9903,
     answer: "Denver, Colorado, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-09. ViralHog upload:
+    // https://www.youtube.com/watch?v=NPJGTGyPC00. Place from the description: "Occurred on April
+    // 18, 2023 / Scarborough, Ontario, Canada". The uploader's licensing line names the city; the
+    // pin is the city's center as the geocoder puts it.
+    youtubeId: "NPJGTGyPC00",
+    start: 1.99, end: 22.91,
+    lat: 43.773, lng: -79.2576,
+    answer: "Scarborough, Ontario, Canada (approx.)"
   }
 ];
