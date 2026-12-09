@@ -770,5 +770,15 @@ const ROUNDS = [
     start: 1.99, end: 22.91,
     lat: 43.773, lng: -79.2576,
     answer: "Scarborough, Ontario, Canada (approx.)"
+  },
+  {
+    // Added after review on 2026-12-09. ViralHog upload:
+    // https://www.youtube.com/watch?v=RS2R6UdLJqw. Place from the description: "Occurred on
+    // February 21, 2019 / Burnsville, Minnesota, USA". The uploader's licensing line names the
+    // city; the pin is the city's center as the geocoder puts it.
+    youtubeId: "RS2R6UdLJqw",
+    start: 0.94, end: 10.76,
+    lat: 44.7671, lng: -93.2774,
+    answer: "Burnsville, Minnesota, USA (approx.)"
   }
 ];
