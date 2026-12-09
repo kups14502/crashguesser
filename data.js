@@ -780,5 +780,15 @@ const ROUNDS = [
     start: 0.94, end: 10.76,
     lat: 44.7671, lng: -93.2774,
     answer: "Burnsville, Minnesota, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-09. ViralHog upload:
+    // https://www.youtube.com/watch?v=SjnN9c7dfXo. Place from the description: "Occurred on June
+    // 2, 2020 / San Diego, California, USA". The uploader's licensing line names the city; the pin
+    // is the city's center as the geocoder puts it.
+    youtubeId: "SjnN9c7dfXo",
+    start: 2.64, end: 30.36,
+    lat: 32.7157, lng: -117.1638,
+    answer: "San Diego, California, USA (approx.)"
   }
 ];
