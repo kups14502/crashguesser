@@ -810,5 +810,15 @@ const ROUNDS = [
     start: 3.92, end: 45.08,
     lat: 32.3777, lng: -86.3091,
     answer: "Montgomery, Alabama, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-10. ViralHog upload:
+    // https://www.youtube.com/watch?v=4Knan5NRv9M. Place from the description: "Occurred on May
+    // 2022 / Sheffield, England, UK". The uploader's licensing line names the city; the pin is the
+    // city's center as the geocoder puts it.
+    youtubeId: "4Knan5NRv9M",
+    start: 3.33, end: 38.27,
+    lat: 53.3807, lng: -1.4702,
+    answer: "Sheffield, England, UK (approx.)"
   }
 ];
