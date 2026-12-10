@@ -790,5 +790,15 @@ const ROUNDS = [
     start: 2.64, end: 30.36,
     lat: 32.7157, lng: -117.1638,
     answer: "San Diego, California, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-10. ViralHog upload:
+    // https://www.youtube.com/watch?v=iZ3JPlE8v-w. Place from the description: "Occurred on
+    // February 19, 2026 / Araraquara, Brazil". The uploader's licensing line names the city; the
+    // pin is the city's center as the geocoder puts it.
+    youtubeId: "iZ3JPlE8v-w",
+    start: 2.11, end: 24.29,
+    lat: -21.7887, lng: -48.1773,
+    answer: "Araraquara, Brazil (approx.)"
   }
 ];
