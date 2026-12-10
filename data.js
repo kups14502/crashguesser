@@ -800,5 +800,15 @@ const ROUNDS = [
     start: 2.11, end: 24.29,
     lat: -21.7887, lng: -48.1773,
     answer: "Araraquara, Brazil (approx.)"
+  },
+  {
+    // Added after review on 2026-12-10. ViralHog upload:
+    // https://www.youtube.com/watch?v=ge0aHjAug-w. Place from the description: "Occurred on April
+    // 6, 2021 / Montgomery, Alabama, USA". The uploader's licensing line names the city; the pin
+    // is the city's center as the geocoder puts it.
+    youtubeId: "ge0aHjAug-w",
+    start: 3.92, end: 45.08,
+    lat: 32.3777, lng: -86.3091,
+    answer: "Montgomery, Alabama, USA (approx.)"
   }
 ];
