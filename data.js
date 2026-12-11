@@ -820,5 +820,15 @@ const ROUNDS = [
     start: 3.33, end: 38.27,
     lat: 53.3807, lng: -1.4702,
     answer: "Sheffield, England, UK (approx.)"
+  },
+  {
+    // Added after review on 2026-12-11. ViralHog upload:
+    // https://www.youtube.com/watch?v=73W_KxPQU9I. Place from the description: "Occurred on June
+    // 4, 2025 / Houston, Texas, USA". The uploader's licensing line names the city; the pin is the
+    // city's center as the geocoder puts it.
+    youtubeId: "73W_KxPQU9I",
+    start: 1.93, end: 22.17,
+    lat: 29.7589, lng: -95.3677,
+    answer: "Houston, Texas, USA (approx.)"
   }
 ];
