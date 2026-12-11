@@ -830,5 +830,15 @@ const ROUNDS = [
     start: 1.93, end: 22.17,
     lat: 29.7589, lng: -95.3677,
     answer: "Houston, Texas, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-11. ViralHog upload:
+    // https://www.youtube.com/watch?v=2zf59RoxDX4. Place from the description: "Occurred on May
+    // 25, 2018 / Tingalpa, QLD, Australia". The uploader's licensing line names the city; the pin
+    // is the city's center as the geocoder puts it.
+    youtubeId: "2zf59RoxDX4",
+    start: 2.24, end: 25.76,
+    lat: -27.4736, lng: 153.1251,
+    answer: "Tingalpa, Queensland, Australia (approx.)"
   }
 ];
