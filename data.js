@@ -850,5 +850,14 @@ const ROUNDS = [
     start: 1.68, end: 19.32,
     lat: 39.167, lng: -86.5343,
     answer: "Bloomington, Indiana, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-13. ViralHog upload:
+    // https://www.youtube.com/watch?v=wP-t3rpdLjg. Place from the description: "Modbury, South
+    // Australia, Australia". A single dashcam collision at a precisely named roundabout, with no
+    // visible place-revealing text.
+    youtubeId: "wP-t3rpdLjg",
+    lat: -34.8327, lng: 138.6876,
+    answer: "Modbury, South Australia, Australia (Smart Road & Reservoir Road)"
   }
 ];
