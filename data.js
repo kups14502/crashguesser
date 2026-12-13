@@ -859,5 +859,14 @@ const ROUNDS = [
     youtubeId: "wP-t3rpdLjg",
     lat: -34.8327, lng: 138.6876,
     answer: "Modbury, South Australia, Australia (Smart Road & Reservoir Road)"
+  },
+  {
+    // Added after review on 2026-12-13. ViralHog upload:
+    // https://www.youtube.com/watch?v=fpQKMjuq9tA. Place from the description: "Newark, England".
+    // A single continuous dashcam incident at the named Brownhills Roundabout, without visible
+    // location text.
+    youtubeId: "fpQKMjuq9tA",
+    lat: 53.0924, lng: -0.7878,
+    answer: "Newark-on-Trent, England, UK (Brownhills Roundabout, approx.)"
   }
 ];
