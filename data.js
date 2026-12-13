@@ -840,5 +840,15 @@ const ROUNDS = [
     start: 2.24, end: 25.76,
     lat: -27.4736, lng: 153.1251,
     answer: "Tingalpa, Queensland, Australia (approx.)"
+  },
+  {
+    // Added after review on 2026-12-13. ViralHog upload:
+    // https://www.youtube.com/watch?v=2eDc08ZWceU. Place from the description: "Occurred on March
+    // 30, 2020 / Bloomington, Indiana, USA". The uploader's licensing line names the city; the pin
+    // is the city's center as the geocoder puts it.
+    youtubeId: "2eDc08ZWceU",
+    start: 1.68, end: 19.32,
+    lat: 39.167, lng: -86.5343,
+    answer: "Bloomington, Indiana, USA (approx.)"
   }
 ];
