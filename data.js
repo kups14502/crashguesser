@@ -868,5 +868,15 @@ const ROUNDS = [
     youtubeId: "fpQKMjuq9tA",
     lat: 53.0924, lng: -0.7878,
     answer: "Newark-on-Trent, England, UK (Brownhills Roundabout, approx.)"
+  },
+  {
+    // Added after review on 2026-12-15. ViralHog upload:
+    // https://www.youtube.com/watch?v=mv0N1hikXK4. Place from the description: "Occurred on
+    // February 28, 2019 / Doswell, Virginia, USA". The uploader's licensing line names the city;
+    // the pin is the city's center as the geocoder puts it.
+    youtubeId: "mv0N1hikXK4",
+    start: 2.64, end: 30.36,
+    lat: 37.8601, lng: -77.4641,
+    answer: "Doswell, Virginia, USA (approx.)"
   }
 ];
