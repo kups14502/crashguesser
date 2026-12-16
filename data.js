@@ -888,5 +888,15 @@ const ROUNDS = [
     start: 2.46, end: 28.24,
     lat: 14.5008, lng: 120.9915,
     answer: "Paranaque, Philippines (approx.)"
+  },
+  {
+    // Added after review on 2026-12-16. ViralHog upload:
+    // https://www.youtube.com/watch?v=XNdEW2NKgi4. Place from the description: "Occurred on
+    // September 15, 2023 / Lillington, North Carolina, USA". The uploader's licensing line names
+    // the city; the pin is the city's center as the geocoder puts it.
+    youtubeId: "XNdEW2NKgi4",
+    start: 1.78, end: 20.42,
+    lat: 35.3991, lng: -78.8156,
+    answer: "Lillington, North Carolina, USA (approx.)"
   }
 ];
