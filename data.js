@@ -878,5 +878,15 @@ const ROUNDS = [
     start: 2.64, end: 30.36,
     lat: 37.8601, lng: -77.4641,
     answer: "Doswell, Virginia, USA (approx.)"
+  },
+  {
+    // Added after review on 2026-12-16. ViralHog upload:
+    // https://www.youtube.com/watch?v=kTXpfTXH1mk. Place from the description: "Occurred on
+    // February 24, 2018 / Paranaque, Philippines". The uploader's licensing line names the city;
+    // the pin is the city's center as the geocoder puts it.
+    youtubeId: "kTXpfTXH1mk",
+    start: 2.46, end: 28.24,
+    lat: 14.5008, lng: 120.9915,
+    answer: "Paranaque, Philippines (approx.)"
   }
 ];
